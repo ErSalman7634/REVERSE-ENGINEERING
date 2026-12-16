@@ -1,20 +1,24 @@
-# Reverse Engineering Python Scripts
+# Reverse Engineering & Security Learning Archive
 
-![Python Logo](https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg)
+This repository is an archive of older scripts and experiments collected while learning Python, Android/Termux tooling and cybersecurity.
 
-This repository contains a collection of Python scripts designed for cloning of facebook accounts and phishing tasks. The scripts include a variety of tools that can be used for analyzing and manipulating data of facebook account, extracting information, automating analysis, and other facebook tasks. I decoded these scripts from cypthon and many layers so i named my repository to Reverse Engineering
+## Safety notice
 
+A review found legacy scripts that automate third-party account login attempts, generate password guesses, collect session cookies or access tokens, and enumerate other users' account data. Those functions are not suitable for public distribution or authorized security testing.
 
-## Table of Contents
-- [Introduction](#introduction)
- - [Goals ](#Goals)
+On this improvement branch, identified account-abuse scripts are replaced with inert notices. They do not perform network requests, request credentials, process cookies, or attempt logins. The original `main` branch is left unchanged so the historical files remain available to the repository owner.
 
+**Do not run old scripts from the original branch.** If any real access tokens, passwords, cookies or other credentials were ever committed, revoke or rotate them immediately. Removing a file in a later commit does not erase it from Git history.
 
-## Introduction
+## Safe learning direction
 
-Reverse engineering is a critical skill in cybersecurity, software analysis, and forensics. This repository provides a set of Python scripts that can be used to automate and facilitate reverse engineering tasks. These scripts are open-source and can be freely used and modified.
+For a professional cybersecurity portfolio, focus on:
+- Static code analysis and documenting suspicious behavior.
+- Python utilities that operate on local sample files.
+- Defensive network monitoring in a lab you own or have permission to test.
+- Secure coding, input validation and dependency management.
+- Reproducible write-ups that explain scope, authorization and limitations.
 
-### Goals:
-- Automate common reverse engineering tasks using Python.
-- Provide a collection of reusable scripts for security researchers, developers, and enthusiasts.
-- Help reverse engineers streamline
+## Repository status
+
+This branch is a cleanup proposal. Review its changes before merging it into `main`. Historical content on `main` has not been deleted or rewritten.
